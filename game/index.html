@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kick-Off Cup — 5v5 Soccer: 4 tactics, 12 pass combos, 3 stamina zones</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #052e16; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(1280px, 100vw, calc((100vh - 36px) * 1280 / 720)); }
+  canvas { display: block; width: 100%; height: auto; background: #16a34a; }
+  #help { color: #bbf7d0; font: 14px sans-serif; text-align: center; padding: 8px 4px; height: 20px; }
+  #help b { color: #fde047; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>WASD / arrows</b> move &nbsp;·&nbsp; <b>X</b> ground pass &nbsp;·&nbsp; <b>V</b> through ball &nbsp;·&nbsp; <b>C</b> lob &nbsp;·&nbsp; <b>SPACE</b> hold to shoot &nbsp;·&nbsp; <b>SHIFT</b> sprint &nbsp;·&nbsp; <b>1–4</b> tactic &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> rematch</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/players.js"></script>
+<script src="src/crowd.js"></script>
+<script src="src/pitch.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/match.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
